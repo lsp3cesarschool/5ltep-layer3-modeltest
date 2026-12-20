@@ -1,4 +1,4 @@
-*Updated 2026-11-20 12:21 UTC · 30 gold cases · 3 seeds each · production prompt at `52fe9ea`*
+*Updated 2026-12-20 09:51 UTC · 30 gold cases · 3 seeds each · production prompt at `ee6e879`*
 
 **Recommendation:** the production model is the best eligible candidate.
 

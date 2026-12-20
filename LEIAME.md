@@ -39,7 +39,7 @@ em que o pipeline de fato roda.
 ## Classificação
 
 <!-- LEADERBOARD:START -->
-*Atualizado em 2026-11-20 12:21 UTC · 30 casos do gabarito · 3 sementes cada · prompt de produção em `52fe9ea`*
+*Atualizado em 2026-12-20 09:51 UTC · 30 casos do gabarito · 3 sementes cada · prompt de produção em `ee6e879`*
 
 **Recomendação:** o modelo de produção é o melhor candidato elegível.
 
